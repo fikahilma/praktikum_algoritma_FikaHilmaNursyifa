@@ -13,7 +13,7 @@ switch (kode) {
     case 3:
         cout << 10000 * jam << endl;
         break;
-    defult:
+    default:
         cout << "KODE TIDAK VALID" << endl;   
 }
     return 0;
